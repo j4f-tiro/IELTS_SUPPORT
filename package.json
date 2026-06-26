@@ -1,0 +1,80 @@
+{
+  "name": "ielts-trainer",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "main": "electron/main.cjs",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "electron": "npm run build && electron .",
+    "dist": "npm run build && electron-builder --win",
+    "gen:reading": "tsx scripts/gen-reading.ts",
+    "gen:writing": "tsx scripts/gen-writing.ts",
+    "gen:speaking": "tsx scripts/gen-speaking.ts",
+    "gen:grammar": "tsx scripts/gen-grammar.ts",
+    "sync:content": "tsx scripts/sync-content.ts",
+    "enrich:reading": "tsx scripts/enrich-reading.ts",
+    "gen:voca": "tsx scripts/gen-voca.ts",
+    "gen:voca:phrases": "tsx scripts/gen-voca-phrases.ts",
+    "gen:voca:images": "tsx scripts/gen-voca-images.ts",
+    "gen:voca:images:ai": "tsx scripts/gen-voca-images-ai.ts",
+    "gen:listening": "tsx scripts/gen-listening.ts",
+    "gen:listening:batch": "tsx scripts/gen-listening-batch.ts",
+    "add:subtitles": "tsx scripts/add-listening-subtitles.ts",
+    "add:timestamps": "tsx scripts/add-timestamps.ts",
+    "add:subtitles:shard": "tsx scripts/add-subtitles-shard.ts",
+    "merge:subtitle:shards": "tsx scripts/merge-subtitle-shards.ts"
+  },
+  "build": {
+    "appId": "com.ielts-trainer.app",
+    "productName": "IELTS Trainer",
+    "copyright": "Personal use",
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "electron/main.cjs"
+    ],
+    "extraResources": [
+      { "from": "dist/assets",    "to": "dist/assets",    "filter": ["**/*"] },
+      { "from": "dist/index.html","to": "dist/index.html" },
+      { "from": "dist/debug.html","to": "dist/debug.html" },
+      { "from": "public/content", "to": "dist/content",   "filter": ["**/*.json"] },
+      { "from": "public/vocab-img","to": "dist/vocab-img","filter": ["**/*.jpg"] },
+      { "from": "public/audio",   "to": "dist/audio",     "filter": ["**/*.mp3"] }
+    ],
+    "win": {
+      "target": [{ "target": "nsis", "arch": ["x64"] }]
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "shortcutName": "IELTS Trainer",
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "perMachine": false
+    }
+  },
+  "dependencies": {
+    "dexie": "^4.0.8",
+    "dexie-react-hooks": "^1.1.7",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "ts-fsrs": "^4.4.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.5.0",
+    "@types/react": "^18.3.5",
+    "@types/react-dom": "^18.3.0",
+    "@vitejs/plugin-react": "^4.3.1",
+    "dotenv": "^16.4.5",
+    "electron": "^42.5.0",
+    "electron-builder": "^26.15.3",
+    "tsx": "^4.19.0",
+    "typescript": "^5.5.4",
+    "vite": "^5.4.2",
+    "youtube-transcript": "^1.2.1"
+  }
+}

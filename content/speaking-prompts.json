@@ -1,0 +1,842 @@
+[
+  {
+    "id": "s1-hometown",
+    "part": 1,
+    "prompt": "Let's talk about your hometown. Where is it and what is it like?",
+    "band_level": 4
+  },
+  {
+    "id": "s1-work-study",
+    "part": 1,
+    "prompt": "Do you work or are you a student? Tell me about it.",
+    "band_level": 4
+  },
+  {
+    "id": "s1-free-time",
+    "part": 1,
+    "prompt": "What do you usually do in your free time?",
+    "band_level": 4.5
+  },
+  {
+    "id": "s1-food",
+    "part": 1,
+    "prompt": "What kind of food do you like to eat? Why?",
+    "band_level": 4.5
+  },
+  {
+    "id": "s1-weather",
+    "part": 1,
+    "prompt": "What is the weather usually like where you live?",
+    "band_level": 4
+  },
+  {
+    "id": "s2-teacher",
+    "part": 2,
+    "prompt": "Describe a teacher who has influenced you. You should say: who the teacher was, what subject they taught, what they were like, and explain why they influenced you. You have 1 minute to prepare and should speak for 1-2 minutes.",
+    "band_level": 5
+  },
+  {
+    "id": "s2-trip",
+    "part": 2,
+    "prompt": "Describe a memorable trip you have taken. You should say: where you went, who you went with, what you did, and explain why it was memorable. You have 1 minute to prepare and should speak for 1-2 minutes.",
+    "band_level": 5
+  },
+  {
+    "id": "s2-gift",
+    "part": 2,
+    "prompt": "Describe a gift you gave to someone. You should say: what the gift was, who you gave it to, why you chose it, and explain how the person felt about it. You have 1 minute to prepare and should speak for 1-2 minutes.",
+    "band_level": 5
+  },
+  {
+    "id": "s3-education",
+    "part": 3,
+    "prompt": "Do you think the role of teachers will change in the future because of technology? Why or why not?",
+    "band_level": 5.5
+  },
+  {
+    "id": "s3-travel",
+    "part": 3,
+    "prompt": "Why do you think people enjoy travelling to other countries?",
+    "band_level": 5.5
+  },
+  {
+    "id": "s3-gifts",
+    "part": 3,
+    "prompt": "In your country, on what occasions do people usually give gifts?",
+    "band_level": 5.5
+  },
+  {
+    "id": "s1-b3-name",
+    "part": 1,
+    "prompt": "What is your name, and where are you from?",
+    "band_level": 3
+  },
+  {
+    "id": "s1-b3-family",
+    "part": 1,
+    "prompt": "Can you tell me about your family? How many people are there?",
+    "band_level": 3
+  },
+  {
+    "id": "s1-b3-daily",
+    "part": 1,
+    "prompt": "What do you usually do every day?",
+    "band_level": 3.5
+  },
+  {
+    "id": "s1-b3-color",
+    "part": 1,
+    "prompt": "What is your favourite colour? Why do you like it?",
+    "band_level": 3
+  },
+  {
+    "id": "s1-b3-home",
+    "part": 1,
+    "prompt": "Tell me about your home. How many rooms does it have?",
+    "band_level": 3.5
+  },
+  {
+    "id": "s1-b3-morning",
+    "part": 1,
+    "prompt": "What time do you wake up in the morning? What do you do first?",
+    "band_level": 3
+  },
+  {
+    "id": "s1-b3-friends",
+    "part": 1,
+    "prompt": "Do you have many friends? What do you do together?",
+    "band_level": 3.5
+  },
+  {
+    "id": "s1-b3-pet",
+    "part": 1,
+    "prompt": "Do you have a pet, or do you like animals? Which animal do you like?",
+    "band_level": 3
+  },
+  {
+    "id": "s1-b3-weather",
+    "part": 1,
+    "prompt": "Do you like sunny days or rainy days? Why?",
+    "band_level": 3.5
+  },
+  {
+    "id": "s1-b3-drink",
+    "part": 1,
+    "prompt": "What do you like to drink? When do you drink it?",
+    "band_level": 3
+  },
+  {
+    "id": "s2-b3-family",
+    "part": 2,
+    "prompt": "Describe your family. You should say: how many people are in your family, who they are, what they do, and explain why your family is important to you. You have 1 minute to prepare and should speak for 1-2 minutes.",
+    "band_level": 3.5
+  },
+  {
+    "id": "s2-b3-room",
+    "part": 2,
+    "prompt": "Describe your bedroom. You should say: what is in it, what colour it is, what you usually do there, and explain why you like it. You have 1 minute to prepare and should speak for 1-2 minutes.",
+    "band_level": 3.5
+  },
+  {
+    "id": "s2-b3-friend",
+    "part": 2,
+    "prompt": "Describe your best friend. You should say: who this person is, how you met, what you do together, and explain why you like this person. You have 1 minute to prepare and should speak for 1-2 minutes.",
+    "band_level": 3.5
+  },
+  {
+    "id": "s2-b3-food",
+    "part": 2,
+    "prompt": "Describe a food you like to eat. You should say: what it is, when you eat it, who makes it, and explain why you like it. You have 1 minute to prepare and should speak for 1-2 minutes.",
+    "band_level": 3.5
+  },
+  {
+    "id": "s3-b3-family-important",
+    "part": 3,
+    "prompt": "Why is family important to most people?",
+    "band_level": 3.5
+  },
+  {
+    "id": "s3-b3-city-good",
+    "part": 3,
+    "prompt": "Is your city or town a good place to live? Why?",
+    "band_level": 3.5
+  },
+  {
+    "id": "s3-b3-healthy-food",
+    "part": 3,
+    "prompt": "Why is it important to eat healthy food?",
+    "band_level": 3.5
+  },
+  {
+    "id": "s3-b3-friends-help",
+    "part": 3,
+    "prompt": "How can friends help each other?",
+    "band_level": 3.5
+  },
+  {
+    "id": "s-b4-work-study",
+    "part": 1,
+    "band_level": 4,
+    "prompt": "Do you work or are you a student? Tell me a little about what you do."
+  },
+  {
+    "id": "s-b4-free-time",
+    "part": 1,
+    "band_level": 4,
+    "prompt": "What do you usually do in your free time?"
+  },
+  {
+    "id": "s-b4-food",
+    "part": 1,
+    "band_level": 4,
+    "prompt": "What kind of food do you like? Why do you like it?"
+  },
+  {
+    "id": "s-b4-weather",
+    "part": 1,
+    "band_level": 4,
+    "prompt": "Do you like the weather where you live? Why or why not?"
+  },
+  {
+    "id": "s-b4-transport",
+    "part": 1,
+    "band_level": 4,
+    "prompt": "How do you usually travel around your city or town?"
+  },
+  {
+    "id": "s-b4-routine",
+    "part": 1,
+    "band_level": 4,
+    "prompt": "Can you tell me about your daily routine?"
+  },
+  {
+    "id": "s-b4-reading",
+    "part": 1,
+    "band_level": 4,
+    "prompt": "Do you enjoy reading? What do you like to read?"
+  },
+  {
+    "id": "s-b4-cue-friend",
+    "part": 2,
+    "band_level": 4,
+    "prompt": "Describe a friend you like. You should say: who this person is, how you met them, what you usually do together, and explain why you like this person. You have 1 minute to prepare and should speak for 1-2 minutes."
+  },
+  {
+    "id": "s-b4-cue-place",
+    "part": 2,
+    "band_level": 4,
+    "prompt": "Describe a place you like to visit. You should say: where it is, how often you go there, what you do there, and explain why you like it. You have 1 minute to prepare and should speak for 1-2 minutes."
+  },
+  {
+    "id": "s-b4-cue-hobby",
+    "part": 2,
+    "band_level": 4,
+    "prompt": "Describe a hobby you enjoy. You should say: what the hobby is, how you started it, how often you do it, and explain why you enjoy it. You have 1 minute to prepare and should speak for 1-2 minutes."
+  },
+  {
+    "id": "s-b4-p3-friendship",
+    "part": 3,
+    "band_level": 4,
+    "prompt": "Why do you think friendship is important in people’s lives?"
+  },
+  {
+    "id": "s-b4-p3-travel",
+    "part": 3,
+    "band_level": 4,
+    "prompt": "Do people in your country prefer to travel locally or abroad? Why?"
+  },
+  {
+    "id": "s-b4-p3-hobbies",
+    "part": 3,
+    "band_level": 4,
+    "prompt": "How have people’s hobbies changed compared to the past?"
+  },
+  {
+    "id": "s-cha-mon-an-yeu-thich",
+    "part": 1,
+    "band_level": 3,
+    "prompt": "What is your favorite food? Why do you like it?"
+  },
+  {
+    "id": "s-buoi-sang-cua-ban",
+    "part": 1,
+    "band_level": 3,
+    "prompt": "What time do you usually wake up in the morning? What do you do first?"
+  },
+  {
+    "id": "s-nha-o-cua-ban",
+    "part": 1,
+    "band_level": 3,
+    "prompt": "Do you live in a house or an apartment? Which room do you like best?"
+  },
+  {
+    "id": "s-nguoi-ban-than",
+    "part": 2,
+    "band_level": 3,
+    "prompt": "Describe a good friend of yours. You should say: what their name is, how you met them, what you like to do together, and explain why they are a good friend. You have 1 minute to prepare and should speak for 1-2 minutes."
+  },
+  {
+    "id": "s-mot-ngay-dang-nho",
+    "part": 2,
+    "band_level": 3,
+    "prompt": "Describe a happy day you remember well. You should say: when it was, where you were, who you were with, what you did, and explain why it was such a happy day. You have 1 minute to prepare and should speak for 1-2 minutes."
+  },
+  {
+    "id": "s-vat-nuoi-cua-ban",
+    "part": 2,
+    "band_level": 3,
+    "prompt": "Describe a pet you have or had. You should say: what kind of animal it is, what it looks like, what it likes to do, and explain why you like or liked it. You have 1 minute to prepare and should speak for 1-2 minutes."
+  },
+  {
+    "id": "s-hoat-dong-ngay-le",
+    "part": 2,
+    "band_level": 3,
+    "prompt": "Describe a festival or holiday you celebrate. You should say: what it is, when it happens, what you do during it, and explain why you enjoy it. You have 1 minute to prepare and should speak for 1-2 minutes."
+  },
+  {
+    "id": "s-mon-hoc-yeu-thich",
+    "part": 2,
+    "band_level": 3,
+    "prompt": "Describe a subject you liked in school. You should say: what it was, who taught it, what you learned, and explain why you enjoyed it. You have 1 minute to prepare and should speak for 1-2 minutes."
+  },
+  {
+    "id": "s-loi-ich-cua-tap-the-duc",
+    "part": 3,
+    "band_level": 3,
+    "prompt": "Why is it important for people to exercise regularly?"
+  },
+  {
+    "id": "s-anh-huong-cong-nghe",
+    "part": 3,
+    "band_level": 3,
+    "prompt": "How has technology changed the way people communicate with each other?"
+  },
+  {
+    "id": "s-tam-quan-trong-cua-gia-dinh",
+    "part": 3,
+    "band_level": 3,
+    "prompt": "What role does family play in a person's life?"
+  },
+  {
+    "id": "s-hoc-tieng-anh",
+    "part": 3,
+    "band_level": 3,
+    "prompt": "What are some good ways to learn a new language like English?"
+  },
+  {
+    "id": "s-favorite-color",
+    "part": 1,
+    "band_level": 3,
+    "prompt": "What is your favorite color? Why do you like it?"
+  },
+  {
+    "id": "s-describe-sunday",
+    "part": 2,
+    "band_level": 3,
+    "prompt": "Describe a typical Sunday in your life. You should say: what you usually do, who you spend time with, why you like or dislike this day. You have 1 minute to prepare and should speak for 1-2 minutes."
+  },
+  {
+    "id": "s-weekend-activities",
+    "part": 3,
+    "band_level": 3,
+    "prompt": "Do you think weekends are important for people? Why or why not?"
+  },
+  {
+    "id": "s-describe-your-family",
+    "part": 2,
+    "band_level": 3.5,
+    "prompt": "Describe your family. You should say: how many people are in your family, what they look like, what they do, and explain how you feel about your family. You have 1 minute to prepare and should speak for 1-2 minutes."
+  },
+  {
+    "id": "s-do-girls-like-shopping",
+    "part": 3,
+    "band_level": 3.5,
+    "prompt": "Do you think girls like shopping more than boys? Why or why not?"
+  },
+  {
+    "id": "s-morning-or-evening",
+    "part": 1,
+    "band_level": 3.5,
+    "prompt": "Do you prefer the morning or the evening? Why?"
+  },
+  {
+    "id": "s-describe-your-best-friend",
+    "part": 2,
+    "band_level": 3.5,
+    "prompt": "Describe your best friend. You should say: who your best friend is, how you met, what you usually do together, and explain why you are good friends. You have 1 minute to prepare and should speak for 1-2 minutes."
+  },
+  {
+    "id": "s-why-people-keep-pets",
+    "part": 3,
+    "band_level": 3.5,
+    "prompt": "Why do some people keep pets at home? Do you think pets are good for children?"
+  },
+  {
+    "id": "s-hometown-what-like",
+    "part": 1,
+    "band_level": 3.5,
+    "prompt": "What is your hometown like? Do you like living there?"
+  },
+  {
+    "id": "s-describe-a-meal-you-enjoy",
+    "part": 2,
+    "band_level": 3.5,
+    "prompt": "Describe a meal you really enjoy. You should say: what the meal is, when you usually eat it, who you eat with, and explain why you like it so much. You have 1 minute to prepare and should speak for 1-2 minutes."
+  },
+  {
+    "id": "s-is-english-important",
+    "part": 3,
+    "band_level": 3.5,
+    "prompt": "Is it important for young people to learn English? Why do you think so?"
+  },
+  {
+    "id": "s-describe-a-holiday",
+    "part": 2,
+    "band_level": 3.5,
+    "prompt": "Describe a holiday you enjoyed. You should say: where you went, who you went with, what you did there, and explain why it was a good holiday. You have 1 minute to prepare and should speak for 1-2 minutes."
+  },
+  {
+    "id": "s-should-children-play-outside",
+    "part": 3,
+    "band_level": 3.5,
+    "prompt": "Do you think children should spend more time playing outside or inside? What are the benefits of playing outside?"
+  },
+  {
+    "id": "s-hometown-weather",
+    "part": 1,
+    "band_level": 3.5,
+    "prompt": "What is the weather like in your hometown?"
+  },
+  {
+    "id": "s-describe-your-favorite-season",
+    "part": 2,
+    "band_level": 3.5,
+    "prompt": "Describe your favorite season. You should say: what season it is, what the weather is like during this season, what you usually do during this season, and explain why it is your favorite season. You have 1 minute to prepare and should speak for 1-2 minutes."
+  },
+  {
+    "id": "s-morning-routine",
+    "part": 1,
+    "band_level": 4,
+    "prompt": "What do you usually do in the morning?"
+  },
+  {
+    "id": "s-favorite-season",
+    "part": 1,
+    "band_level": 4,
+    "prompt": "What is your favorite season? Why?"
+  },
+  {
+    "id": "s-pet-owner",
+    "part": 2,
+    "band_level": 4,
+    "prompt": "Describe a pet you have or would like to have. You should say: what kind of pet it is, what its name is, what it looks like, and why you like it. You have 1 minute to prepare and should speak for 1-2 minutes."
+  },
+  {
+    "id": "s-weekend-activity",
+    "part": 1,
+    "band_level": 4,
+    "prompt": "What do you like to do on weekends?"
+  },
+  {
+    "id": "s-hometown-place",
+    "part": 2,
+    "band_level": 4,
+    "prompt": "Describe a place in your hometown you like to visit. You should say: where it is, what you do there, who you go with, and why you enjoy it. You have 1 minute to prepare and should speak for 1-2 minutes."
+  },
+  {
+    "id": "s-public-transport",
+    "part": 1,
+    "band_level": 4,
+    "prompt": "Do you prefer taking the bus or the train? Why?"
+  },
+  {
+    "id": "s-music-taste",
+    "part": 1,
+    "band_level": 4,
+    "prompt": "What kind of music do you like?"
+  },
+  {
+    "id": "s-festival-experience",
+    "part": 2,
+    "band_level": 4,
+    "prompt": "Describe a festival you have celebrated. You should say: what festival it is, when it happens, what you do during it, and why you like it. You have 1 minute to prepare and should speak for 1-2 minutes."
+  },
+  {
+    "id": "s-learning-language",
+    "part": 3,
+    "band_level": 4,
+    "prompt": "Why do you think some people find it easy to learn a new language while others don't?"
+  },
+  {
+    "id": "s-favorite-food",
+    "part": 1,
+    "band_level": 4,
+    "prompt": "What is your favorite food? Do you cook it yourself?"
+  },
+  {
+    "id": "s-sports-benefits",
+    "part": 3,
+    "band_level": 4,
+    "prompt": "Do you think sports are important for children? Why or why not?"
+  },
+  {
+    "id": "s-neighbor-role",
+    "part": 3,
+    "band_level": 4,
+    "prompt": "In your opinion, what makes a good neighbor?"
+  },
+  {
+    "id": "s-bands4-hometown",
+    "part": 1,
+    "band_level": 4,
+    "prompt": "Where do you live? Is it a big city or a small town?"
+  },
+  {
+    "id": "s-bands4-describe-friend",
+    "part": 2,
+    "band_level": 4,
+    "prompt": "Describe a good friend you have. You should say: who this person is, how you met, what you like to do together, and explain why you like them. You have 1 minute to prepare and should speak for 1-2 minutes."
+  },
+  {
+    "id": "s-bands4-friends-importance",
+    "part": 3,
+    "band_level": 4,
+    "prompt": "Why is it important to have friends? Do you think it is easy to make new friends as an adult?"
+  },
+  {
+    "id": "s-41a2b3c4",
+    "part": 1,
+    "band_level": 4.5,
+    "prompt": "What is your favourite type of weather? Why do you like it?"
+  },
+  {
+    "id": "s-5d6e7f8g",
+    "part": 1,
+    "band_level": 4.5,
+    "prompt": "Do you like to watch movies at home or in a cinema? Tell me about your choice."
+  },
+  {
+    "id": "s-9h0i1j2k",
+    "part": 1,
+    "band_level": 4.5,
+    "prompt": "How often do you use public transport? What do you think about it?"
+  },
+  {
+    "id": "s-3l4m5n6o",
+    "part": 2,
+    "band_level": 4.5,
+    "prompt": "Describe a gift you gave to someone. You should say: who you gave it to, what the gift was, why you chose it, and how the person felt. You have 1 minute to prepare and should speak for 1-2 minutes."
+  },
+  {
+    "id": "s-7p8q9r0s",
+    "part": 2,
+    "band_level": 4.5,
+    "prompt": "Describe a place you like to visit with your family. You should say: where it is, what you do there, why you enjoy it, and how often you go. You have 1 minute to prepare and should speak for 1-2 minutes."
+  },
+  {
+    "id": "s-1t2u3v4w",
+    "part": 2,
+    "band_level": 4.5,
+    "prompt": "Describe a meal you cooked or helped to cook. You should say: what it was, what ingredients you used, who you cooked for, and if it was a success. You have 1 minute to prepare and should speak for 1-2 minutes."
+  },
+  {
+    "id": "s-5x6y7z8a",
+    "part": 3,
+    "band_level": 4.5,
+    "prompt": "Why do you think many people prefer eating at home instead of going to restaurants?"
+  },
+  {
+    "id": "s-9b0c1d2e",
+    "part": 3,
+    "band_level": 4.5,
+    "prompt": "What are the benefits of learning to cook at a young age?"
+  },
+  {
+    "id": "s-3f4g5h6i",
+    "part": 3,
+    "band_level": 4.5,
+    "prompt": "Do you think it is important for cities to have parks and green spaces? Why?"
+  },
+  {
+    "id": "s-7j8k9l0m",
+    "part": 1,
+    "band_level": 4.5,
+    "prompt": "What do you usually do in your free time? Give an example."
+  },
+  {
+    "id": "s-1n2o3p4q",
+    "part": 2,
+    "band_level": 4.5,
+    "prompt": "Describe a time you helped someone. You should say: who you helped, how you helped them, why they needed help, and how you felt after. You have 1 minute to prepare and should speak for 1-2 minutes."
+  },
+  {
+    "id": "s-5r6s7t8u",
+    "part": 1,
+    "band_level": 4.5,
+    "prompt": "Do you like listening to music? What kind of music do you enjoy most?"
+  },
+  {
+    "id": "s-part3-weather-001",
+    "part": 3,
+    "band_level": 4.5,
+    "prompt": "Do you think the weather in your country affects how people feel or what they do? Why or why not?"
+  },
+  {
+    "id": "s-5-p1-001",
+    "part": 1,
+    "band_level": 5,
+    "prompt": "What is your favorite day of the week? Why do you like it?"
+  },
+  {
+    "id": "s-5-p1-002",
+    "part": 1,
+    "band_level": 5,
+    "prompt": "Do you prefer to study alone or with friends? Why?"
+  },
+  {
+    "id": "s-5-p2-001",
+    "part": 2,
+    "band_level": 5,
+    "prompt": "Describe a friend you like to spend time with. You should say: who this friend is, how you met, what you do together, and explain why you enjoy spending time with them. You have 1 minute to prepare and should speak for 1-2 minutes."
+  },
+  {
+    "id": "s-5-p1-003",
+    "part": 1,
+    "band_level": 5,
+    "prompt": "How often do you watch TV? What kind of programs do you like?"
+  },
+  {
+    "id": "s-5-p3-001",
+    "part": 3,
+    "band_level": 5,
+    "prompt": "Why do some people prefer to stay at home instead of going out on weekends?"
+  },
+  {
+    "id": "s-5-p2-002",
+    "part": 2,
+    "band_level": 5,
+    "prompt": "Describe a meal you really enjoyed. You should say: what you ate, where you ate it, who was with you, and explain why you enjoyed it so much. You have 1 minute to prepare and should speak for 1-2 minutes."
+  },
+  {
+    "id": "s-5-p1-004",
+    "part": 1,
+    "band_level": 5,
+    "prompt": "Do you like to take public transportation or drive a car? Why?"
+  },
+  {
+    "id": "s-5-p3-002",
+    "part": 3,
+    "band_level": 5,
+    "prompt": "Do you think it's important for young people to learn how to cook? Why or why not?"
+  },
+  {
+    "id": "s-5-p2-003",
+    "part": 2,
+    "band_level": 5,
+    "prompt": "Describe a place you like to visit in your free time. You should say: where it is, how often you go there, what you do there, and explain why you like this place. You have 1 minute to prepare and should speak for 1-2 minutes."
+  },
+  {
+    "id": "s-5-p1-005",
+    "part": 1,
+    "band_level": 5,
+    "prompt": "What is your favorite season? What do you like to do during that season?"
+  },
+  {
+    "id": "s-5-p3-003",
+    "part": 3,
+    "band_level": 5,
+    "prompt": "Do you think people today have more free time or less free time than in the past? Why?"
+  },
+  {
+    "id": "s-5-p2-004",
+    "part": 2,
+    "band_level": 5,
+    "prompt": "Describe a present you received that made you very happy. You should say: who gave it to you, what it was, why they gave it to you, and explain why you were so happy. You have 1 minute to prepare and should speak for 1-2 minutes."
+  },
+  {
+    "id": "s-5-hobby-relax",
+    "part": 1,
+    "band_level": 5,
+    "prompt": "What do you usually do in your free time to relax?"
+  },
+  {
+    "id": "s-5-park-visit",
+    "part": 2,
+    "band_level": 5,
+    "prompt": "Describe a time you visited a park or a garden near your home. You should say: where it was, who you went with, what you did there, and explain why you enjoyed it. You have 1 minute to prepare and should speak for 1-2 minutes."
+  },
+  {
+    "id": "s-5-outdoor-benefit",
+    "part": 3,
+    "band_level": 5,
+    "prompt": "Why do you think people enjoy spending time outdoors?"
+  },
+  {
+    "id": "s-favorite-weather",
+    "part": 1,
+    "band_level": 5.5,
+    "prompt": "What kind of weather do you like most? Why?"
+  },
+  {
+    "id": "s-describe-a-close-friend",
+    "part": 2,
+    "band_level": 5.5,
+    "prompt": "Describe a close friend you have. You should say: who this person is, how you met, what you like to do together, and explain why this friend is important to you. You have 1 minute to prepare and should speak for 1-2 minutes."
+  },
+  {
+    "id": "s-public-transport-benefits",
+    "part": 3,
+    "band_level": 5.5,
+    "prompt": "Do you think using public transport is better than driving a car? Why or why not?"
+  },
+  {
+    "id": "s-describe-a-memorable-holiday",
+    "part": 2,
+    "band_level": 5.5,
+    "prompt": "Describe a memorable holiday you had. You should say: where you went, who you went with, what you did there, and explain why it was so memorable. You have 1 minute to prepare and should speak for 1-2 minutes."
+  },
+  {
+    "id": "s-children-playing-outside",
+    "part": 3,
+    "band_level": 5.5,
+    "prompt": "Should children spend more time playing outdoors? Why do you think that?"
+  },
+  {
+    "id": "s-describe-a-useful-website",
+    "part": 2,
+    "band_level": 5.5,
+    "prompt": "Describe a useful website you have used. You should say: what the website is, how you found it, how you use it, and explain why it is useful. You have 1 minute to prepare and should speak for 1-2 minutes."
+  },
+  {
+    "id": "s-technology-in-daily-life",
+    "part": 3,
+    "band_level": 5.5,
+    "prompt": "How has technology changed the way people communicate with each other?"
+  },
+  {
+    "id": "s-hobbies-in-free-time",
+    "part": 1,
+    "band_level": 5.5,
+    "prompt": "What do you like to do in your free time? Is it a popular hobby in your country?"
+  },
+  {
+    "id": "s-describe-an-old-person-you-admire",
+    "part": 2,
+    "band_level": 5.5,
+    "prompt": "Describe an old person you admire. You should say: who this person is, how you know them, what they are like, and explain why you admire them. You have 1 minute to prepare and should speak for 1-2 minutes."
+  },
+  {
+    "id": "s-importance-of-friendship",
+    "part": 3,
+    "band_level": 5.5,
+    "prompt": "Why is friendship important in people's lives? Can you give some reasons?"
+  },
+  {
+    "id": "s-phan-1-cau-hoi-so-thich-an-uong-o-band-5.5",
+    "part": 1,
+    "band_level": 5.5,
+    "prompt": "What is your favorite type of food? Why do you like it?"
+  },
+  {
+    "id": "s-family-meal",
+    "part": 1,
+    "band_level": 3,
+    "prompt": "Do you often eat meals with your family?"
+  },
+  {
+    "id": "s-describe-park",
+    "part": 2,
+    "band_level": 3,
+    "prompt": "Describe a park near your home. You should say: where it is, what you can do there, how often you go there, and explain why you like it. You have 1 minute to prepare and should speak for 1-2 minutes."
+  },
+  {
+    "id": "s-phones-old-people",
+    "part": 3,
+    "band_level": 3,
+    "prompt": "Do you think it's easy for old people to use mobile phones?"
+  },
+  {
+    "id": "s-hobby-outside",
+    "part": 1,
+    "band_level": 3,
+    "prompt": "What is your favorite hobby to do outside?"
+  },
+  {
+    "id": "s-family-member",
+    "part": 1,
+    "band_level": 3.5,
+    "prompt": "Can you tell me about your family? How many people are in your family?"
+  },
+  {
+    "id": "s-your-favorite-room",
+    "part": 2,
+    "band_level": 3.5,
+    "prompt": "Describe your favorite room in your house. You should say: what room it is, what is in the room, what you do in this room, and explain why you like it. You have 1 minute to prepare and should speak for 1-2 minutes."
+  },
+  {
+    "id": "s-weekend-hobbies",
+    "part": 1,
+    "band_level": 3.5,
+    "prompt": "What do you usually do on weekends? Do you like to stay at home or go out?"
+  },
+  {
+    "id": "s-my-favorite-room",
+    "part": 1,
+    "band_level": 4,
+    "prompt": "What is your favorite room in your home? Why do you like it?"
+  },
+  {
+    "id": "s-why-do-people-need-friends",
+    "part": 3,
+    "band_level": 4,
+    "prompt": "Why do you think people need friends in their lives? Is it important to have many friends?"
+  },
+  {
+    "id": "s-hometown-favorite-place",
+    "part": 1,
+    "band_level": 4.5,
+    "prompt": "What is your favorite place in your hometown? Why do you like it?"
+  },
+  {
+    "id": "s-describe-a-daily-routine",
+    "part": 2,
+    "band_level": 4.5,
+    "prompt": "Describe a daily routine that you usually do. You should say: what the routine is, when you do it, how you feel when you do it, and explain why you like or dislike this routine. You have 1 minute to prepare and should speak for 1-2 minutes."
+  },
+  {
+    "id": "s-importance-of-holidays",
+    "part": 3,
+    "band_level": 4.5,
+    "prompt": "Do you think holidays are important for people? Why or why not?"
+  },
+  {
+    "id": "s-ngay-thuong-cua-ban",
+    "part": 1,
+    "band_level": 5,
+    "prompt": "What do you usually do on a typical day?"
+  },
+  {
+    "id": "s-mon-an-yeu-thich",
+    "part": 2,
+    "band_level": 5,
+    "prompt": "Describe your favorite meal. You should say: what the meal is, where you usually eat it, who you eat it with, and explain why it is your favorite. You have 1 minute to prepare and should speak for 1-2 minutes."
+  },
+  {
+    "id": "s-thoi-tiet-va-cam-xuc",
+    "part": 3,
+    "band_level": 5,
+    "prompt": "Do you think the weather can affect how people feel? Why or why not?"
+  },
+  {
+    "id": "s-describe-friend-from-childhood",
+    "part": 2,
+    "band_level": 5.5,
+    "prompt": "Describe a friend you had when you were a child. You should say: who this friend was, how you met, what you liked to do together, and explain why this friendship was special. You have 1 minute to prepare and should speak for 1-2 minutes."
+  },
+  {
+    "id": "s-importance-of-hobbies",
+    "part": 3,
+    "band_level": 5.5,
+    "prompt": "Do you think it is important for people to have hobbies? Why or why not?"
+  }
+]

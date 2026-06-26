@@ -1,0 +1,632 @@
+[
+  {
+    "id": "w1-chart-coffee",
+    "task_type": "task1",
+    "prompt": "The chart below shows the amount of coffee (in kg) consumed per person per year in four countries (Finland, Norway, Brazil, and Vietnam) in 2010 and 2020. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
+    "band_level": 4.5
+  },
+  {
+    "id": "w1-table-transport",
+    "task_type": "task1",
+    "prompt": "The table below shows the percentage of people using different types of transport (car, bus, bicycle, walking) to get to work in a city in 2000 and 2020. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
+    "band_level": 4.5
+  },
+  {
+    "id": "w1-process-paper",
+    "task_type": "task1",
+    "prompt": "The diagram below shows the process of recycling paper. Summarise the information by describing the main stages of the process. Write at least 150 words.",
+    "band_level": 5
+  },
+  {
+    "id": "w2-technology-education",
+    "task_type": "task2",
+    "prompt": "Some people believe that technology has made students lazy, while others think it helps them learn better. Discuss both views and give your own opinion. Write at least 250 words.",
+    "band_level": 5
+  },
+  {
+    "id": "w2-city-living",
+    "task_type": "task2",
+    "prompt": "More and more people are moving from the countryside to live in big cities. What are the advantages and disadvantages of this trend? Write at least 250 words.",
+    "band_level": 5
+  },
+  {
+    "id": "w2-environment-individual",
+    "task_type": "task2",
+    "prompt": "Some people think that protecting the environment is the responsibility of governments, not individuals. To what extent do you agree or disagree? Write at least 250 words.",
+    "band_level": 5.5
+  },
+  {
+    "id": "w2-online-shopping",
+    "task_type": "task2",
+    "prompt": "Online shopping is becoming more popular than shopping in stores. Do the advantages of this development outweigh the disadvantages? Write at least 250 words.",
+    "band_level": 5.5
+  },
+  {
+    "id": "w1-b3-fruit-bar",
+    "task_type": "task1",
+    "prompt": "The bar chart below shows how many apples, bananas, and oranges one family ate in one week. Apples: 14, bananas: 21, oranges: 7. Describe the main information. Write at least 150 words.",
+    "band_level": 3.5
+  },
+  {
+    "id": "w1-b3-students-table",
+    "task_type": "task1",
+    "prompt": "The table below shows the number of students in three classes at a small school in 2023. Class A: 25 students, Class B: 30 students, Class C: 20 students. Describe the main information. Write at least 150 words.",
+    "band_level": 3.5
+  },
+  {
+    "id": "w1-b3-travel-pie",
+    "task_type": "task1",
+    "prompt": "The pie chart below shows how the students in one class travel to school. Walk: 50%, bus: 30%, bicycle: 20%. Describe the main information. Write at least 150 words.",
+    "band_level": 3
+  },
+  {
+    "id": "w2-b3-eat-home-restaurant",
+    "task_type": "task2",
+    "prompt": "Some people like to eat at home. Other people like to eat in restaurants. Which do you prefer? Give reasons for your answer. Write at least 250 words.",
+    "band_level": 3.5
+  },
+  {
+    "id": "w2-b3-city-or-country",
+    "task_type": "task2",
+    "prompt": "Do you prefer to live in a city or in the countryside? Give reasons and examples to support your answer. Write at least 250 words.",
+    "band_level": 3.5
+  },
+  {
+    "id": "w2-b3-pet-good",
+    "task_type": "task2",
+    "prompt": "Some people think that having a pet is good for them. Do you agree or disagree? Give reasons for your answer. Write at least 250 words.",
+    "band_level": 3
+  },
+  {
+    "id": "w2-b3-study-time",
+    "task_type": "task2",
+    "prompt": "Some students like to study in the morning. Other students like to study at night. Which time is better for you? Why? Write at least 250 words.",
+    "band_level": 3.5
+  },
+  {
+    "id": "w2-b3-sport-health",
+    "task_type": "task2",
+    "prompt": "Many people think that playing sport is important for good health. Do you agree? Give reasons and examples. Write at least 250 words.",
+    "band_level": 3
+  },
+  {
+    "id": "w2-b3-television",
+    "task_type": "task2",
+    "prompt": "Some people watch television for many hours every day. Do you think watching television is good or bad? Give your opinion. Write at least 250 words.",
+    "band_level": 3.5
+  },
+  {
+    "id": "w2-b3-many-friends",
+    "task_type": "task2",
+    "prompt": "Some people like to have many friends. Other people like to have only a few close friends. Which is better? Why? Write at least 250 words.",
+    "band_level": 3.5
+  },
+  {
+    "id": "w-b4-sports-bar",
+    "task_type": "task1",
+    "band_level": 4,
+    "prompt": "The bar chart below shows the number of students in a school who chose four different sports (football, basketball, swimming, and tennis) in 2020. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words."
+  },
+  {
+    "id": "w-b4-transport-table",
+    "task_type": "task1",
+    "band_level": 4,
+    "prompt": "The table below shows the percentage of people in a town who used three types of transport (bus, car, and bicycle) to travel to work in 2019. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words."
+  },
+  {
+    "id": "w-b4-income-pie",
+    "task_type": "task1",
+    "band_level": 4,
+    "prompt": "The pie chart below shows how an average family spends its monthly income on four things: food, housing, transport, and entertainment. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words."
+  },
+  {
+    "id": "w-b4-school-age",
+    "task_type": "task2",
+    "band_level": 4,
+    "prompt": "Some people think children should start school at a very young age. Others believe children should start school when they are older. Discuss both views and give your own opinion. Write at least 250 words."
+  },
+  {
+    "id": "w-b4-film-home",
+    "task_type": "task2",
+    "band_level": 4,
+    "prompt": "Many people prefer to watch films at home rather than at the cinema. What are the advantages and disadvantages of watching films at home? Write at least 250 words."
+  },
+  {
+    "id": "w-b4-city-countryside",
+    "task_type": "task2",
+    "band_level": 4,
+    "prompt": "Some people prefer to live in a big city, while others prefer to live in the countryside. Which do you think is better? Give reasons for your answer. Write at least 250 words."
+  },
+  {
+    "id": "w-b4-healthy-food",
+    "task_type": "task2",
+    "band_level": 4,
+    "prompt": "Today many people eat fast food instead of cooking at home. Why do people eat fast food? Is this a positive or negative development? Write at least 250 words."
+  },
+  {
+    "id": "w-ds-writing-task-1-high-tech-expor",
+    "task_type": "task1",
+    "band_level": 8,
+    "prompt": "The bar chart below shows the total value of high-technology exports from Country A, Country B, and Country C between 2000 and 2020. The pie chart illustrates the distribution of these exports across four distinct sectors (Pharmaceuticals, Aerospace, Telecommunications, and Electronics) for Country B in 2020.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant."
+  },
+  {
+    "id": "w-ds-writing-task-2-ai-and-automati",
+    "task_type": "task2",
+    "band_level": 8,
+    "prompt": "In many countries, the rapid advancement of artificial intelligence and automation has led to significant changes in the workforce. While some argue that these technologies will create unprecedented economic growth and new professional opportunities, others fear they will lead to widespread unemployment and deepen social inequality.\n\nDiscuss both these views and give your own opinion.\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience."
+  },
+  {
+    "id": "w-ds-writing-task-1-global-water-co",
+    "task_type": "task1",
+    "band_level": 7,
+    "prompt": "The line graph below shows the global consumption of water by three different sectors (agriculture, industrial, and domestic) from 1900 to 2000. The table illustrates water consumption in two specific countries, Brazil and the Democratic Republic of Congo, in the year 2000.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant."
+  },
+  {
+    "id": "w-ds-writing-task-2-the-impact-of-r",
+    "task_type": "task2",
+    "band_level": 7,
+    "prompt": "As remote work becomes increasingly common, many companies are allowing their employees to work from home full-time. Some people believe that this trend has a positive impact on both employees and employers, while others argue that it brings more disadvantages.\n\nDiscuss both these views and give your own opinion.\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience."
+  },
+  {
+    "id": "w-weather-bar",
+    "task_type": "task1",
+    "band_level": 3,
+    "prompt": "The bar chart below shows the average monthly temperature (in degrees Celsius) in City X for the year 2023. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words."
+  },
+  {
+    "id": "w-education-discussion",
+    "task_type": "task2",
+    "band_level": 3,
+    "prompt": "Some people think that children should start school at a very early age, while others believe they should start at a later age. Discuss both views and give your own opinion. Write at least 250 words."
+  },
+  {
+    "id": "w-coffee-process",
+    "task_type": "task1",
+    "band_level": 3,
+    "prompt": "The diagram below shows the process of making instant coffee. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words."
+  },
+  {
+    "id": "w-fastfood-advantages",
+    "task_type": "task2",
+    "band_level": 3,
+    "prompt": "Nowadays, many people eat fast food more often than traditional home-cooked meals. What are the advantages and disadvantages of this trend? Give your opinion and examples. Write at least 250 words."
+  },
+  {
+    "id": "w-internet-users-table",
+    "task_type": "task1",
+    "band_level": 3,
+    "prompt": "The table below shows the number of internet users (in millions) in five different countries in 2010, 2015, and 2020. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words."
+  },
+  {
+    "id": "w-traffic-problem-solution",
+    "task_type": "task2",
+    "band_level": 3,
+    "prompt": "Traffic congestion is becoming a serious problem in many cities around the world. What are the causes of this problem? What solutions can you suggest? Write at least 250 words."
+  },
+  {
+    "id": "w-library-map",
+    "task_type": "task1",
+    "band_level": 3,
+    "prompt": "The maps below show the layout of a public library in 2000 and in 2023. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words."
+  },
+  {
+    "id": "w-sport-opinion",
+    "task_type": "task2",
+    "band_level": 3,
+    "prompt": "Some people believe that playing sports is the best way for children to learn teamwork, while others think there are better ways. To what extent do you agree or disagree? Write at least 250 words."
+  },
+  {
+    "id": "w-dong-ho-hang-ngay",
+    "task_type": "task1",
+    "band_level": 3,
+    "prompt": "The bar chart below shows the number of hours spent on different daily activities by an average adult in a city. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nHours per day: Sleeping 8, Working 7, Watching TV 2, Eating 1.5, Commuting 1, Other leisure 4.5.\n\nWrite at least 150 words."
+  },
+  {
+    "id": "w-giao-thong-cong-cong",
+    "task_type": "task2",
+    "band_level": 3,
+    "prompt": "Some people think that using public transport (like buses and trains) is the best way to reduce traffic problems. Others believe that building more roads is a better solution. Discuss both views and give your own opinion. Write at least 250 words."
+  },
+  {
+    "id": "w-hoc-ngoai-ngu",
+    "task_type": "task2",
+    "band_level": 3,
+    "prompt": "Nowadays, many children learn English at school. Some parents think this is very important for their future. Others believe that learning local languages or other skills is more important. What are the advantages and disadvantages of learning English early in life? Write at least 250 words."
+  },
+  {
+    "id": "w-tieu-thu-nuoc",
+    "task_type": "task1",
+    "band_level": 3,
+    "prompt": "The table below shows the amount of water used per person per day in three different countries in 2020. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nCountry A: 150 litres, Country B: 200 litres, Country C: 80 litres.\n\nUses: Drinking, Cooking, Washing, Gardening.\n\nWrite at least 150 words."
+  },
+  {
+    "id": "w-thuc-an-nhanh",
+    "task_type": "task2",
+    "band_level": 3,
+    "prompt": "Fast food is becoming more and more popular in many countries. Some people say this causes health problems like obesity and heart disease. What problems does fast food cause? What can governments and individuals do to solve these problems? Write at least 250 words."
+  },
+  {
+    "id": "w-du-lich-quoc-te",
+    "task_type": "task1",
+    "band_level": 3,
+    "prompt": "The line graph below shows the number of international tourists visiting a small island country from 2010 to 2019. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\n2010: 500,000; 2012: 600,000; 2014: 750,000; 2016: 900,000; 2018: 1,100,000; 2019: 1,200,000.\n\nWrite at least 150 words."
+  },
+  {
+    "id": "w-daily-routine-pie-chart",
+    "task_type": "task1",
+    "band_level": 3.5,
+    "prompt": "The pie chart below shows how a student spends 24 hours on a typical school day. The activities include sleeping, studying, eating, playing, and doing housework. The chart shows: sleeping 8 hours, studying 6 hours, eating 2 hours, playing 5 hours, and housework 3 hours. Write a report describing the information. Write at least 150 words."
+  },
+  {
+    "id": "w-buying-local-food-opinion",
+    "task_type": "task2",
+    "band_level": 3.5,
+    "prompt": "Some people think that buying food from local markets is better for the environment and the community. Others prefer to buy food from large supermarkets because it is cheaper and more convenient. Discuss both views and give your own opinion. Write at least 250 words."
+  },
+  {
+    "id": "w-my-town-map-process",
+    "task_type": "task1",
+    "band_level": 3.5,
+    "prompt": "The map below shows a small town called Greenfield in 2010 and in 2020. In 2010, the town had a small park, one school, one supermarket, and many houses. In 2020, the town had a new hospital, a new library, more houses, and the park was smaller. Write a report describing the changes. Write at least 150 words."
+  },
+  {
+    "id": "w-sport-exercise-problem-solution",
+    "task_type": "task2",
+    "band_level": 3.5,
+    "prompt": "Many people today do not do enough physical exercise. This can cause health problems like obesity and heart disease. What are the reasons for this lack of exercise? What solutions can you suggest? Write at least 250 words."
+  },
+  {
+    "id": "w-water-use-bar-chart",
+    "task_type": "task1",
+    "band_level": 3.5,
+    "prompt": "The bar chart below shows the average daily water use per person in four different countries: Country A, Country B, Country C, and Country D. The water is used for drinking, cooking, washing, and gardening. Country A uses 150 liters, Country B uses 200 liters, Country C uses 100 liters, and Country D uses 250 liters. Write a report comparing the data. Write at least 150 words."
+  },
+  {
+    "id": "w-children-jobs-advantages-disadvantages",
+    "task_type": "task2",
+    "band_level": 3.5,
+    "prompt": "In some countries, children do part-time jobs during their school holidays. Some people think this is a good experience for them. Others think children should relax and enjoy their holidays. What are the advantages and disadvantages of children having part-time jobs? Write at least 250 words."
+  },
+  {
+    "id": "w-plant-growth-process",
+    "task_type": "task1",
+    "band_level": 3.5,
+    "prompt": "The diagram below shows the process of a plant growing from a seed. The steps are: (1) put the seed in soil, (2) add water, (3) the seed grows roots, (4) a small stem appears, (5) leaves grow, and (6) the plant becomes big. Write a report describing the process. Write at least 150 words."
+  },
+  {
+    "id": "w-movies-music-opinion",
+    "task_type": "task2",
+    "band_level": 3.5,
+    "prompt": "Some people prefer to watch movies at home on their TV or computer. Other people prefer to go to the cinema to watch movies. Which do you prefer and why? Give reasons and examples to support your answer. Write at least 250 words."
+  },
+  {
+    "id": "w-daily-routine-bar",
+    "task_type": "task1",
+    "band_level": 3.5,
+    "prompt": "The bar chart shows the daily activities of students in a school from Monday to Friday. The activities include studying, playing, sleeping, and eating. The hours per day are: studying 6 hours, playing 2 hours, sleeping 8 hours, and eating 1.5 hours. Summarize the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words."
+  },
+  {
+    "id": "w-smartphone-opinion",
+    "task_type": "task2",
+    "band_level": 3.5,
+    "prompt": "Some people think that using smartphones is bad for young children because they spend too much time on screens. Other people think that smartphones can help children learn new things. Discuss both views and give your own opinion. Write at least 250 words."
+  },
+  {
+    "id": "w-family-meals-table",
+    "task_type": "task1",
+    "band_level": 3.5,
+    "prompt": "The table shows the number of family meals per week in a city in 2010 and 2020. The data includes: breakfast (4 times in 2010, 3 times in 2020), lunch (3 times in 2010, 2 times in 2020), and dinner (6 times in 2010, 5 times in 2020). Summarize the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words."
+  },
+  {
+    "id": "w-public-transport-problem-solution",
+    "task_type": "task2",
+    "band_level": 3.5,
+    "prompt": "In many cities, people prefer to use their own cars instead of public transport. This causes traffic jams and air pollution. What problems does this cause, and what solutions can you suggest? Write at least 250 words."
+  },
+  {
+    "id": "w-park-process",
+    "task_type": "task1",
+    "band_level": 3.5,
+    "prompt": "The diagram shows the process of planting a tree in a park. The steps are: dig a hole (30 cm deep), place the tree, fill the hole with soil, water the tree, and put a fence around it. Summarize the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words."
+  },
+  {
+    "id": "w-teachers-opinion",
+    "task_type": "task2",
+    "band_level": 3.5,
+    "prompt": "Some people believe that teachers are more important than parents in a child's education. Others argue that parents play a bigger role. Discuss both views and give your own opinion. Write at least 250 words."
+  },
+  {
+    "id": "w-bar-chart-daily-water-consumption",
+    "task_type": "task1",
+    "band_level": 4,
+    "prompt": "The bar chart below shows the average daily water consumption (in liters) per person in four different countries in 2022. Summarize the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words."
+  },
+  {
+    "id": "w-opinion-essay-online-learning",
+    "task_type": "task2",
+    "band_level": 4,
+    "prompt": "Some people think that online learning is better than traditional classroom learning. Others believe that face-to-face classes are more effective. Discuss both views and give your own opinion. Write at least 250 words."
+  },
+  {
+    "id": "w-line-graph-temperature-change",
+    "task_type": "task1",
+    "band_level": 4,
+    "prompt": "The line graph shows the average monthly temperature (in degrees Celsius) in a city over one year. Summarize the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words."
+  },
+  {
+    "id": "w-advantages-disadvantages-urban-living",
+    "task_type": "task2",
+    "band_level": 4,
+    "prompt": "Many people choose to live in big cities for better opportunities. However, living in urban areas also has some disadvantages. What are the advantages and disadvantages of living in a big city? Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words."
+  },
+  {
+    "id": "w-pie-chart-energy-sources",
+    "task_type": "task1",
+    "band_level": 4,
+    "prompt": "The pie charts below show the percentage of energy sources used in a country in 2000 and 2020. Summarize the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words."
+  },
+  {
+    "id": "w-problem-solution-plastic-waste",
+    "task_type": "task2",
+    "band_level": 4,
+    "prompt": "Plastic waste is a serious environmental problem in many countries. What are the main causes of this problem, and what solutions can be taken to reduce plastic pollution? Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words."
+  },
+  {
+    "id": "w-table-population-growth",
+    "task_type": "task1",
+    "band_level": 4,
+    "prompt": "The table shows the population growth (in millions) in three different continents from 1950 to 2020. Summarize the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words."
+  },
+  {
+    "id": "w-opinion-essay-public-transport",
+    "task_type": "task2",
+    "band_level": 4,
+    "prompt": "Some people think that the government should invest more money in public transport, such as buses and trains, rather than building more roads for cars. To what extent do you agree or disagree with this opinion? Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words."
+  },
+  {
+    "id": "w-line-chart-daily-temperature",
+    "task_type": "task1",
+    "band_level": 4,
+    "prompt": "The line chart below shows the average daily temperature in degrees Celsius in a city over a period of 12 months in 2023. The data starts from January (5°C) and ends in December (10°C), with a peak in July (30°C) and a low in January (5°C). Summarise the information by selecting and reporting the main features, and make comparisons where relevant.\nWrite at least 150 words."
+  },
+  {
+    "id": "w-bar-chart-favourite-fruits",
+    "task_type": "task1",
+    "band_level": 4,
+    "prompt": "The bar chart below shows the number of kilograms of fruit sold in a small shop during one week. The fruits shown are apples (40 kg), bananas (55 kg), oranges (30 kg), and grapes (20 kg). Summarise the information by selecting and reporting the main features, and make comparisons where relevant.\nWrite at least 150 words."
+  },
+  {
+    "id": "w-pie-cart-energy-sources",
+    "task_type": "task1",
+    "band_level": 4,
+    "prompt": "The pie charts below show the percentages of energy sources used in a small town in 2010 and 2020. In 2010: coal 40%, oil 30%, natural gas 20%, renewable energy 10%. In 2020: coal 25%, oil 20%, natural gas 30%, renewable energy 25%. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.\nWrite at least 150 words."
+  },
+  {
+    "id": "w-opinion-students-part-time-jobs",
+    "task_type": "task2",
+    "band_level": 4,
+    "prompt": "Some people think that high school students should spend more time on their studies and should not have part-time jobs. Others believe that part-time jobs can be helpful for students to learn new skills. Discuss both these views and give your own opinion. Give reasons for your answer and include any relevant examples from your own knowledge or experience.\nWrite at least 250 words."
+  },
+  {
+    "id": "w-daily-routine-bar-chart",
+    "task_type": "task1",
+    "band_level": 4.5,
+    "prompt": "The bar chart below shows the average time (in minutes) spent on daily activities by people in City A in 2023. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nDaily activities: Sleeping (480 min), Working (360 min), Eating (90 min), Commuting (60 min), Exercising (45 min).\n\nWrite at least 150 words."
+  },
+  {
+    "id": "w-advantages-of-learning-new-language",
+    "task_type": "task2",
+    "band_level": 4.5,
+    "prompt": "Some people think that learning a new language is only necessary for travel or work. Others believe it has many other benefits. Discuss both views and give your own opinion. Write at least 250 words."
+  },
+  {
+    "id": "w-weekend-leisure-table",
+    "task_type": "task1",
+    "band_level": 4.5,
+    "prompt": "The table below shows the number of people (in thousands) who participated in different leisure activities on weekends in Town X in 2022. Summarise the information by selecting and reporting the main features.\n\nActivities: Watching TV (200), Reading books (80), Playing sports (50), Shopping (120), Visiting friends (90).\n\nWrite at least 150 words."
+  },
+  {
+    "id": "w-problem-solution-littering",
+    "task_type": "task2",
+    "band_level": 4.5,
+    "prompt": "Many cities face the problem of littering in public places. What are the causes of this problem, and what solutions can you suggest? Write at least 250 words."
+  },
+  {
+    "id": "w-coffee-shop-types-pie-chart",
+    "task_type": "task1",
+    "band_level": 4.5,
+    "prompt": "The pie chart below shows the percentage of different types of coffee drinks sold at a small shop in June 2023. Summarise the information by selecting and reporting the main features.\n\nTypes: Americano (40%), Latte (30%), Cappuccino (18%), Espresso (12%).\n\nWrite at least 150 words."
+  },
+  {
+    "id": "w-opinion-on-watching-news",
+    "task_type": "task2",
+    "band_level": 4.5,
+    "prompt": "Some people believe that watching the news is important to stay informed. Others think it is a waste of time and can be stressful. What is your opinion? Give reasons for your answer and include any relevant examples from your own experience. Write at least 250 words."
+  },
+  {
+    "id": "w-school-canteen-process",
+    "task_type": "task1",
+    "band_level": 4.5,
+    "prompt": "The diagram below shows the steps in how a school canteen prepares meals for students. Summarise the information by selecting and reporting the main features.\n\nSteps: Receive food delivery → Store ingredients → Prepare food (wash, cut) → Cook meals → Serve on trays → Clean up.\n\nWrite at least 150 words."
+  },
+  {
+    "id": "w-advantages-disadvantages-online-shopping",
+    "task_type": "task2",
+    "band_level": 4.5,
+    "prompt": "Online shopping is becoming more popular every year. What are the advantages and disadvantages of buying things online? Write at least 250 words."
+  },
+  {
+    "id": "w-mobile-phone-opinion",
+    "task_type": "task2",
+    "band_level": 4.5,
+    "prompt": "Some people think that using mobile phones too much is bad for our health and social life. Others believe that mobile phones are very useful and help us stay connected. What is your opinion? Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words."
+  },
+  {
+    "id": "w-shopping-habits-table",
+    "task_type": "task1",
+    "band_level": 4.5,
+    "prompt": "The table below shows the percentage of people who shop online in five different countries in 2020 and 2023. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nCountry: USA | 2020: 45% | 2023: 55%\nCountry: UK  | 2020: 40% | 2023: 50%\nCountry: Japan| 2020: 30% | 2023: 38%\nCountry: Brazil| 2020: 25% | 2023: 35%\nCountry: India| 2020: 20% | 2023: 32%\n\nWrite at least 150 words."
+  },
+  {
+    "id": "w-learning-english-discussion",
+    "task_type": "task2",
+    "band_level": 4.5,
+    "prompt": "More and more people are learning English as a second language. Some people think it is a good idea because it helps people communicate better. Others think that it may harm local languages and cultures. Discuss both these views and give your own opinion. Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words."
+  },
+  {
+    "id": "w-fast-food-process",
+    "task_type": "task1",
+    "band_level": 4.5,
+    "prompt": "The diagram below shows the process of making a simple fast food meal, such as a hamburger with fries. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nStep 1: Buy ingredients (bread, beef, lettuce, potatoes, oil)\nStep 2: Prepare beef patty (shape and cook)\nStep 3: Cut and fry potatoes (make fries)\nStep 4: Assemble burger (add lettuce and patty between bread)\nStep 5: Serve meal (burger and fries on a tray)\n\nWrite at least 150 words."
+  },
+  {
+    "id": "w-bar-chart-1",
+    "task_type": "task1",
+    "band_level": 5,
+    "prompt": "The bar chart below shows the number of hours per week that students in three different countries (Country A, Country B, and Country C) spent on homework in 2020.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words."
+  },
+  {
+    "id": "w-opinion-1",
+    "task_type": "task2",
+    "band_level": 5,
+    "prompt": "Some people believe that children should start learning a foreign language at primary school, while others think it is better to wait until secondary school.\n\nDiscuss both these views and give your own opinion.\n\nWrite at least 250 words."
+  },
+  {
+    "id": "w-line-graph-1",
+    "task_type": "task1",
+    "band_level": 5,
+    "prompt": "The line graph illustrates the number of tourists visiting a small island from 2000 to 2020 (in thousands).\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words."
+  },
+  {
+    "id": "w-advantages-disadvantages-1",
+    "task_type": "task2",
+    "band_level": 5,
+    "prompt": "In many countries, people are living longer than before. Some people say this is a good thing, while others worry about the problems it causes.\n\nWhat are the advantages and disadvantages of having an aging population?\n\nWrite at least 250 words."
+  },
+  {
+    "id": "w-table-1",
+    "task_type": "task1",
+    "band_level": 5,
+    "prompt": "The table below shows the percentage of students who passed their final exams in four subjects (Maths, English, Science, and History) in 2019 and 2020 at a secondary school.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words."
+  },
+  {
+    "id": "w-problem-solution-1",
+    "task_type": "task2",
+    "band_level": 5,
+    "prompt": "More and more people are moving to cities to live and work. This often leads to several problems such as traffic jams and air pollution.\n\nWhat are some problems of living in big cities, and what solutions can you suggest?\n\nWrite at least 250 words."
+  },
+  {
+    "id": "w-process-1",
+    "task_type": "task1",
+    "band_level": 5,
+    "prompt": "The diagram below shows the process of making chocolate from cocoa beans.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words."
+  },
+  {
+    "id": "w-discussion-1",
+    "task_type": "task2",
+    "band_level": 5,
+    "prompt": "Some people think that the best way to reduce crime is to give longer prison sentences. Others believe that there are better ways, such as education and job training.\n\nDiscuss both these views and give your own opinion.\n\nWrite at least 250 words."
+  },
+  {
+    "id": "w-bar-chart-favorite-leisure-activities",
+    "task_type": "task1",
+    "band_level": 5,
+    "prompt": "The bar chart below shows the favorite leisure activities of teenagers in a small town in 2022. Summarize the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.\n\n(You should describe the chart: watching TV: 70%, playing video games: 60%, reading books: 25%, playing sports: 45%, using social media: 80%)"
+  },
+  {
+    "id": "w-opinion-smartphones-children",
+    "task_type": "task2",
+    "band_level": 5,
+    "prompt": "Some people think that using smartphones is harmful for children, while others believe it helps them learn new things. Discuss both views and give your own opinion. Write at least 250 words."
+  },
+  {
+    "id": "w-advantages-disadvantages-online-learning",
+    "task_type": "task2",
+    "band_level": 5,
+    "prompt": "More and more students are learning online instead of going to traditional schools. What are the advantages and disadvantages of this trend? Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words."
+  },
+  {
+    "id": "w-table-weekly-study-hours",
+    "task_type": "task1",
+    "band_level": 5,
+    "prompt": "The table below shows the number of hours per week that students in different countries spend on homework. Summarize the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.\n\n(You should describe the table: Country A: 5 hours, Country B: 10 hours, Country C: 3 hours, Country D: 8 hours, Country E: 12 hours)"
+  },
+  {
+    "id": "w-daily-routine-chart",
+    "task_type": "task1",
+    "band_level": 5.5,
+    "prompt": "The chart below shows the average daily routine of a typical office worker in Vietnam, including hours spent on work, sleep, leisure, and commuting. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words."
+  },
+  {
+    "id": "w-advantages-of-online-shopping",
+    "task_type": "task2",
+    "band_level": 5.5,
+    "prompt": "Some people think that online shopping is more convenient than shopping in stores. Others believe that shopping in stores offers a better experience. Discuss both views and give your own opinion. Write at least 250 words."
+  },
+  {
+    "id": "w-population-growth-table",
+    "task_type": "task1",
+    "band_level": 5.5,
+    "prompt": "The table below shows the population growth in three different cities (City X, City Y, and City Z) from 2010 to 2020. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words."
+  },
+  {
+    "id": "w-problem-solution-traffic",
+    "task_type": "task2",
+    "band_level": 5.5,
+    "prompt": "Many big cities in the world are facing serious traffic problems. What are the causes of this problem? What can be done to solve it? Write at least 250 words."
+  },
+  {
+    "id": "w-bar-chart-favourite-free-time",
+    "task_type": "task1",
+    "band_level": 5.5,
+    "prompt": "The bar chart below shows the favourite free-time activities of teenagers in a small town. Activities include watching TV, playing sports, reading, and using social media. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words."
+  },
+  {
+    "id": "w-opinion-english-importance",
+    "task_type": "task2",
+    "band_level": 5.5,
+    "prompt": "Some people believe that learning English is the most important skill for young people today, while others think that other subjects like science or history are more important. What is your opinion? Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words."
+  },
+  {
+    "id": "w-process-coffee-making",
+    "task_type": "task1",
+    "band_level": 5.5,
+    "prompt": "The diagram below shows the process of making a cup of coffee, from growing the beans to serving the final drink. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words."
+  },
+  {
+    "id": "w-advantages-disadvantages-mobile-phone",
+    "task_type": "task2",
+    "band_level": 5.5,
+    "prompt": "Nowadays, many people own a mobile phone. What are the advantages and disadvantages of using mobile phones in daily life? Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words."
+  },
+  {
+    "id": "w-sinh-hoat-gia-dinh",
+    "task_type": "task1",
+    "band_level": 5.5,
+    "prompt": "The table below shows the average daily time (in minutes) spent on housework by men and women in a small town in 2020.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\n| Housework type | Men (minutes) | Women (minutes) |\n|----------------|---------------|-----------------|\n| Cooking        | 20            | 60              |\n| Cleaning       | 15            | 45              |\n| Laundry        | 5             | 30              |\n| Shopping       | 25            | 40              |\n| Childcare      | 30            | 50              |\n\nWrite at least 150 words."
+  },
+  {
+    "id": "w-hoc-tieng-anh",
+    "task_type": "task2",
+    "band_level": 5.5,
+    "prompt": "Some people think that learning English is more important than learning local languages. Others believe that local languages should be protected.\n\nDiscuss both these views and give your own opinion.\n\nWrite at least 250 words."
+  },
+  {
+    "id": "w-do-uong-yeu-thich",
+    "task_type": "task1",
+    "band_level": 5.5,
+    "prompt": "The bar chart below shows the favourite drinks of young people (aged 15–25) in a city in 2023.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nFavourite drinks:\n- Coffee: 40%\n- Tea: 25%\n- Soft drinks: 20%\n- Juice: 10%\n- Water: 5%\n\nWrite at least 150 words."
+  },
+  {
+    "id": "w-di-lam-xa",
+    "task_type": "task2",
+    "band_level": 5.5,
+    "prompt": "Nowadays, many people choose to work far away from their hometown. What are the advantages and disadvantages of this trend?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words."
+  },
+  {
+    "id": "w-du-lich-cong-vien",
+    "task_type": "task1",
+    "band_level": 5.5,
+    "prompt": "The diagram below shows the number of visitors (in thousands) to a national park from 2015 to 2020.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nYear | Visitors (thousands)\n2015 | 120\n2016 | 150\n2017 | 180\n2018 | 200\n2019 | 220\n2020 | 160\n\nWrite at least 150 words."
+  }
+]

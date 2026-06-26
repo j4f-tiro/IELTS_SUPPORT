@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html><head><title>DB Debug</title></head>
+<body>
+<h2>IndexedDB Debug</h2>
+<pre id="out">Checking...</pre>
+<button onclick="indexedDB.deleteDatabase('ielts-trainer'); document.getElementById('out').textContent='DB deleted! Reload main app.'">Delete DB</button>
+<script>
+const out = document.getElementById('out');
+const req = indexedDB.open('ielts-trainer');
+req.onerror = () => out.textContent = 'ERROR opening DB: ' + req.error;
+req.onblocked = () => out.textContent = 'DB BLOCKED - close other tabs with this app';
+req.onsuccess = () => {
+  const db = req.result;
+  let info = `DB opened OK\nVersion: ${db.version}\nStores: ${[...db.objectStoreNames].join(', ')}\n\n`;
+  const tx = db.transaction([...db.objectStoreNames], 'readonly');
+  let pending = db.objectStoreNames.length;
+  if (pending === 0) { info += 'No stores found!'; out.textContent = info; return; }
+  for (const name of db.objectStoreNames) {
+    const store = tx.objectStore(name);
+    const countReq = store.count();
+    countReq.onsuccess = () => {
+      info += `  ${name}: ${countReq.result} records\n`;
+      if (--pending === 0) out.textContent = info;
+    };
+    countReq.onerror = () => {
+      info += `  ${name}: ERROR counting\n`;
+      if (--pending === 0) out.textContent = info;
+    };
+  }
+};
+req.onupgradeneeded = (e) => {
+  out.textContent = `DB upgrade triggered from v${e.oldVersion} to v${e.newVersion}. This means the DB was not initialized yet or is being upgraded.`;
+};
+</script>
+</body>
+</html>
+</script>
+</body></html>

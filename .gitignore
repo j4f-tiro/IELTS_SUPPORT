@@ -1,0 +1,57 @@
+# ── Dependencies ─────────────────────────────────────────────────────────────
+node_modules/
+
+# ── Build outputs (generated, không commit) ───────────────────────────────────
+dist/
+release/
+setup-output/
+tsconfig.tsbuildinfo
+
+# ── Electron & installer (chỉ dùng để build .exe, không liên quan npm run dev) ─
+electron/
+*.bat
+
+# ── Environment & secrets ─────────────────────────────────────────────────────
+.env
+.env.*
+!.env.example
+
+# ── Content phụ (không dùng trực tiếp trong app) ─────────────────────────────
+content/voca-words.json
+content/voca-phrases.json
+content/voca-rich.json
+content/rich/
+content/listening-patch-*.json
+
+# public/content/ là output của sync:content — gen lại bằng npm run sync:content
+public/content/
+
+# ── Assets quá lớn cho GitHub (440MB + 470MB) — dùng Git LFS hoặc giữ local ──
+# vocab-img và audio ảnh hưởng app nhưng không thể push lên GitHub thường
+# Giải pháp: dùng git lfs track "public/vocab-img/**" nếu cần
+public/vocab-img/
+public/audio/
+
+# ── Assets Anki import (5.4 GB) — giữ local, không commit ───────────────────
+public/anki_media/
+
+# ── PDF nguồn để gen vocab (parse xong rồi, không cần khi chạy app) ─────────
+voca/
+
+# ── Logs ─────────────────────────────────────────────────────────────────────
+logs/
+*.log
+
+# ── Markdown ─────────────────────────────────────────────────────────────────
+*.md
+
+# ── OS & editor ───────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/settings.json
+
+# ── Test artifacts ────────────────────────────────────────────────────────────
+.playwright-mcp
+test-results/
+playwright-report/
